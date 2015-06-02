@@ -47,7 +47,10 @@ Zcm526  edited
 数据流组成：用户名+用户类别+注册时间+用户状态 
 初步的web应用用户界面
 Wurenzhijing edited
-   
+  ![登录界面](C:\Users\Administrator\Desktop)
+  ![注册](C:\Users\Administrator\Desktop)
+  ![主页](C:\Users\Administrator\Desktop)
+  ![帖子](C:\Users\Administrator\Desktop)
  
  
  
@@ -127,7 +130,8 @@ ZhangNan094 edited
     查询该公司是否具有ISP证，证件对于一个公司的合法性是很好的说明；最好就近选择空间商,出现问题上门找他们退款也方便一些。
 web应用页面总体风格及美工效果
 2fish edited
-  
+  ![登录界面](C:\Users\Administrator\Desktop)
+  ![注册](C:\Users\Administrator\Desktop)
  
 主页面及次页面大概数量
 2fish edited
@@ -162,8 +166,3 @@ gcj018 edited
 由卓基隆负责第3部分的维护
 由高畅军负责第4部分的维护
 其它人员必要时要辅助完成维护。
-
-
-
-
-
